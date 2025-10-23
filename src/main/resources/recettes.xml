@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<recettes>
+    <recette id="1">
+        <nom>Spaghetti Carbonara</nom>
+        <origine>Italie</origine>
+        <difficulte>Facile</difficulte>
+        <tempsPreparation>20</tempsPreparation>
+        <ingredients>
+            <ingredient>Pâtes</ingredient>
+            <ingredient>Œufs</ingredient>
+            <ingredient>Lardons</ingredient>
+            <ingredient>Parmesan</ingredient>
+        </ingredients>
+    </recette>
+    <recette id="2">
+        <nom>Crêpes</nom>
+        <origine>France</origine>
+        <difficulte>Facile</difficulte>
+        <tempsPreparation>15</tempsPreparation>
+        <ingredients>
+            <ingredient>Farine</ingredient>
+            <ingredient>Œufs</ingredient>
+            <ingredient>Lait</ingredient>
+            <ingredient>Sucre</ingredient>
+        </ingredients>
+    </recette>
+    <recette id="3">
+        <nom>Sushi</nom>
+        <origine>Japon</origine>
+        <difficulte>Moyen</difficulte>
+        <tempsPreparation>50</tempsPreparation>
+        <ingredients>
+            <ingredient>Riz</ingredient>
+            <ingredient>Saumon</ingredient>
+            <ingredient>Nori</ingredient>
+            <ingredient>Vinaigre de riz</ingredient>
+        </ingredients>
+    </recette>
+</recettes>
